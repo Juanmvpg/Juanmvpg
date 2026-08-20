@@ -1,17 +1,25 @@
 # 👋 Juan Giménez
 
-**Computer Engineering Student & Digital Systems Technician Student •**
+**Computer Engineering Student & Digital Systems Technician Student**
 
-      **Hands-on handyman & practical problem solver**
+**Hands-on handyman & practical problem solver**
       
 📍 Córdoba, Argentina
+---
+### **🤝 Let’s Connect**
+ •![LinkedIn](https://img.shields.io/badge/-LinkedIn-00599C?logo=linkedin&logoColor=white)
 
+ •📧**juanmartinpintos@gmail.com**   •     **juan.gimenez.pintos@mi.unc.edu.ar**
+ 
+ 
 
 ---
 
 
 ### 🛠️ Tecnologías y Herramientas
 ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
+![ASM](https://img.shields.io/badge/-Assembly-6E4C13?logo=assembly&logoColor=white)
+
 
 
 ---

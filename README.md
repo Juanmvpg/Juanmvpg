@@ -1,7 +1,9 @@
 # 👋 Juan Giménez
 
 **Computer Engineering Student & Digital Systems Technician Student •**
+
       **Hands-on handyman & practical problem solver**
+      
 📍 Córdoba, Argentina
 
 

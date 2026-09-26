@@ -1,6 +1,6 @@
 # 👋 Juan Giménez
 
-**Computer Engineering Student & Digital Systems Technician Student**
+**Computer Engineering Student & Digital Systems Technician Student | Electrician**
 
 **Hands-on handyman & practical problem solver**
       
